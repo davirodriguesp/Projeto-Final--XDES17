@@ -1,0 +1,7751 @@
+fileFormatVersion: 2
+guid: 052fa53754100f547abb13aeed803028
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1262643175037293212
+    second: lynx_robots_0
+  - first:
+      213: 6313486862189578531
+    second: lynx_robots_1
+  - first:
+      213: -2445350168210075549
+    second: lynx_robots_2
+  - first:
+      213: 6349846908708096872
+    second: lynx_robots_3
+  - first:
+      213: -5869667333728342092
+    second: lynx_robots_4
+  - first:
+      213: -8508184139483186360
+    second: lynx_robots_5
+  - first:
+      213: 2436129995039493314
+    second: lynx_robots_6
+  - first:
+      213: 1851129234596844005
+    second: lynx_robots_7
+  - first:
+      213: -8453937849792517362
+    second: lynx_robots_8
+  - first:
+      213: 1121861152914915810
+    second: lynx_robots_9
+  - first:
+      213: -2347257712294234709
+    second: lynx_robots_10
+  - first:
+      213: -4507257263199726241
+    second: lynx_robots_11
+  - first:
+      213: -7751067544046553787
+    second: lynx_robots_12
+  - first:
+      213: 2117297735286236590
+    second: lynx_robots_13
+  - first:
+      213: 2082950631088529088
+    second: lynx_robots_14
+  - first:
+      213: -8010867033043839557
+    second: lynx_robots_15
+  - first:
+      213: 1503099314507612972
+    second: lynx_robots_16
+  - first:
+      213: -2496983631650118188
+    second: lynx_robots_17
+  - first:
+      213: -8292597587846602838
+    second: lynx_robots_18
+  - first:
+      213: -3674818905085522320
+    second: lynx_robots_19
+  - first:
+      213: -1304648274347032475
+    second: lynx_robots_20
+  - first:
+      213: 6746442572538980604
+    second: lynx_robots_21
+  - first:
+      213: -1112416045801542797
+    second: lynx_robots_22
+  - first:
+      213: 1487953820493575912
+    second: lynx_robots_23
+  - first:
+      213: 3443693939654098630
+    second: lynx_robots_24
+  - first:
+      213: -9078883978308121443
+    second: lynx_robots_25
+  - first:
+      213: 2392654020054978055
+    second: lynx_robots_26
+  - first:
+      213: -6489804651031040548
+    second: lynx_robots_27
+  - first:
+      213: -7105015297990637680
+    second: lynx_robots_28
+  - first:
+      213: 9115029269136229111
+    second: lynx_robots_29
+  - first:
+      213: 2937664522548572243
+    second: lynx_robots_30
+  - first:
+      213: 3324771646495298164
+    second: lynx_robots_31
+  - first:
+      213: 8162419294451862857
+    second: lynx_robots_32
+  - first:
+      213: -6139093015860131470
+    second: lynx_robots_33
+  - first:
+      213: -504339027718844309
+    second: lynx_robots_34
+  - first:
+      213: -7810705866648560636
+    second: lynx_robots_35
+  - first:
+      213: 765430219005966592
+    second: lynx_robots_36
+  - first:
+      213: 278045116583819590
+    second: lynx_robots_37
+  - first:
+      213: 900790146351416443
+    second: lynx_robots_38
+  - first:
+      213: 3221212622152760182
+    second: lynx_robots_39
+  - first:
+      213: 2008345967904828794
+    second: lynx_robots_40
+  - first:
+      213: 7660825043860048130
+    second: lynx_robots_41
+  - first:
+      213: -703621754329406039
+    second: lynx_robots_42
+  - first:
+      213: 2655242219476757056
+    second: lynx_robots_43
+  - first:
+      213: 4275299176052635796
+    second: lynx_robots_44
+  - first:
+      213: -6204785171341909369
+    second: lynx_robots_45
+  - first:
+      213: -161486691697939099
+    second: lynx_robots_46
+  - first:
+      213: 8214146969167344961
+    second: lynx_robots_47
+  - first:
+      213: -9101751610962630765
+    second: lynx_robots_48
+  - first:
+      213: -6753498199885722075
+    second: lynx_robots_49
+  - first:
+      213: -6653574024667613002
+    second: lynx_robots_50
+  - first:
+      213: -4573154058746459595
+    second: lynx_robots_51
+  - first:
+      213: 115085590496674626
+    second: lynx_robots_52
+  - first:
+      213: -8036660347915684087
+    second: lynx_robots_53
+  - first:
+      213: 3085965897603014642
+    second: lynx_robots_54
+  - first:
+      213: -8008484382534932456
+    second: lynx_robots_55
+  - first:
+      213: 8851098048585879504
+    second: lynx_robots_56
+  - first:
+      213: -5736075389594278448
+    second: lynx_robots_57
+  - first:
+      213: -2127574508947006233
+    second: lynx_robots_58
+  - first:
+      213: 6029543403054285787
+    second: lynx_robots_59
+  - first:
+      213: -2651788993563144498
+    second: lynx_robots_60
+  - first:
+      213: 8407246802265381602
+    second: lynx_robots_61
+  - first:
+      213: 6638979920970299011
+    second: lynx_robots_62
+  - first:
+      213: 71944048120916603
+    second: lynx_robots_63
+  - first:
+      213: -1321469109538064497
+    second: lynx_robots_64
+  - first:
+      213: 6204561594574548268
+    second: lynx_robots_65
+  - first:
+      213: 1193307951969865053
+    second: lynx_robots_66
+  - first:
+      213: -2928837891361506089
+    second: lynx_robots_67
+  - first:
+      213: -367918231429608932
+    second: lynx_robots_68
+  - first:
+      213: -5449217297776965581
+    second: lynx_robots_69
+  - first:
+      213: -6508373875880783476
+    second: lynx_robots_70
+  - first:
+      213: -6137589825015869759
+    second: lynx_robots_71
+  - first:
+      213: -3236993985019035718
+    second: lynx_robots_72
+  - first:
+      213: -839259455735354574
+    second: lynx_robots_73
+  - first:
+      213: 4802276911133850324
+    second: lynx_robots_74
+  - first:
+      213: -3909603249436574143
+    second: lynx_robots_75
+  - first:
+      213: -739409250061233836
+    second: lynx_robots_76
+  - first:
+      213: 3347944049822546879
+    second: lynx_robots_77
+  - first:
+      213: 7964531221940576890
+    second: lynx_robots_78
+  - first:
+      213: 2631743082719548705
+    second: lynx_robots_79
+  - first:
+      213: -6661748205670281607
+    second: lynx_robots_80
+  - first:
+      213: 4165768817659829848
+    second: lynx_robots_81
+  - first:
+      213: 4543240044220475497
+    second: lynx_robots_82
+  - first:
+      213: 4659408174949853439
+    second: lynx_robots_83
+  - first:
+      213: 2437808621468350263
+    second: lynx_robots_84
+  - first:
+      213: 4716149980656067288
+    second: lynx_robots_85
+  - first:
+      213: 6200554643746237354
+    second: lynx_robots_86
+  - first:
+      213: 3281682530830116836
+    second: lynx_robots_87
+  - first:
+      213: -1830860819494794700
+    second: lynx_robots_88
+  - first:
+      213: -6260925612129333582
+    second: lynx_robots_89
+  - first:
+      213: 2604510368364641055
+    second: lynx_robots_90
+  - first:
+      213: 3527468003586745159
+    second: lynx_robots_91
+  - first:
+      213: 8919139355677743229
+    second: lynx_robots_92
+  - first:
+      213: -235006426341339176
+    second: lynx_robots_93
+  - first:
+      213: -7410506551586009110
+    second: lynx_robots_94
+  - first:
+      213: -5375099206148973392
+    second: lynx_robots_95
+  - first:
+      213: 2187227010740499238
+    second: lynx_robots_96
+  - first:
+      213: 5528743835682342363
+    second: lynx_robots_97
+  - first:
+      213: 8513142695661382077
+    second: lynx_robots_98
+  - first:
+      213: -4793168588036651987
+    second: lynx_robots_99
+  - first:
+      213: -3656339556486762773
+    second: lynx_robots_100
+  - first:
+      213: 8196202586959307481
+    second: lynx_robots_101
+  - first:
+      213: -3394506182502484724
+    second: lynx_robots_102
+  - first:
+      213: -2696542592591634127
+    second: lynx_robots_103
+  - first:
+      213: -6624388466283922732
+    second: lynx_robots_104
+  - first:
+      213: -7265728970543627770
+    second: lynx_robots_105
+  - first:
+      213: -8515505990701335370
+    second: lynx_robots_106
+  - first:
+      213: 5771271700463060999
+    second: lynx_robots_107
+  - first:
+      213: 2367612560032555515
+    second: lynx_robots_108
+  - first:
+      213: 3984064621487671562
+    second: lynx_robots_109
+  - first:
+      213: 7877019264539650448
+    second: lynx_robots_110
+  - first:
+      213: 8961649324770984358
+    second: lynx_robots_111
+  - first:
+      213: 3042737797133656688
+    second: lynx_robots_112
+  - first:
+      213: -2860627633759469964
+    second: lynx_robots_113
+  - first:
+      213: 6430405607232844677
+    second: lynx_robots_114
+  - first:
+      213: 2078757165279939725
+    second: lynx_robots_115
+  - first:
+      213: 1579083939794676361
+    second: lynx_robots_116
+  - first:
+      213: -6152290982941104164
+    second: lynx_robots_117
+  - first:
+      213: -6565428039745625237
+    second: lynx_robots_118
+  - first:
+      213: 9180732704433224174
+    second: lynx_robots_119
+  - first:
+      213: -389386174330012305
+    second: lynx_robots_120
+  - first:
+      213: 8305030256477508617
+    second: lynx_robots_121
+  - first:
+      213: 1700091695917970312
+    second: lynx_robots_122
+  - first:
+      213: -2242757599366389829
+    second: lynx_robots_123
+  - first:
+      213: 5742374366254594770
+    second: lynx_robots_124
+  - first:
+      213: 1302574861787741826
+    second: lynx_robots_125
+  - first:
+      213: -8658623384844177920
+    second: lynx_robots_126
+  - first:
+      213: 753631407370477300
+    second: lynx_robots_127
+  - first:
+      213: 248260723403230077
+    second: lynx_robots_128
+  - first:
+      213: -3016449542919848969
+    second: lynx_robots_129
+  - first:
+      213: -7102406277415617557
+    second: lynx_robots_130
+  - first:
+      213: 6836148892404481576
+    second: lynx_robots_131
+  - first:
+      213: -2490162654375131229
+    second: lynx_robots_132
+  - first:
+      213: 5874002322457165932
+    second: lynx_robots_133
+  - first:
+      213: -7596813566550834441
+    second: lynx_robots_134
+  - first:
+      213: 5837414754654754088
+    second: lynx_robots_135
+  - first:
+      213: -378680630769559690
+    second: lynx_robots_136
+  - first:
+      213: 3675347802408808910
+    second: lynx_robots_137
+  - first:
+      213: -3219572662600972099
+    second: lynx_robots_138
+  - first:
+      213: 6646780170832351984
+    second: lynx_robots_139
+  - first:
+      213: 1361625422560361018
+    second: lynx_robots_140
+  - first:
+      213: 4922796862103497482
+    second: lynx_robots_141
+  - first:
+      213: 6631851213361927164
+    second: lynx_robots_142
+  - first:
+      213: 2725919294738948203
+    second: lynx_robots_143
+  - first:
+      213: 8346197052729092313
+    second: lynx_robots_144
+  - first:
+      213: -3227042089238859588
+    second: lynx_robots_145
+  - first:
+      213: 1655751363835570066
+    second: lynx_robots_146
+  - first:
+      213: 5621348191900780698
+    second: lynx_robots_147
+  - first:
+      213: 5401564553468454596
+    second: lynx_robots_148
+  - first:
+      213: -2276704698030408188
+    second: lynx_robots_149
+  - first:
+      213: 5615617348769282140
+    second: lynx_robots_150
+  - first:
+      213: 5407399794406894482
+    second: lynx_robots_151
+  - first:
+      213: 6320688686393964639
+    second: lynx_robots_152
+  - first:
+      213: -6001787091863839971
+    second: lynx_robots_153
+  - first:
+      213: -6954705024427377036
+    second: lynx_robots_154
+  - first:
+      213: 4476189697086205504
+    second: lynx_robots_155
+  - first:
+      213: -5339041899191876514
+    second: lynx_robots_156
+  - first:
+      213: -3275465035658217428
+    second: lynx_robots_157
+  - first:
+      213: -1739187121629048787
+    second: lynx_robots_158
+  - first:
+      213: 5626307607272161952
+    second: lynx_robots_159
+  - first:
+      213: -5000997917870020908
+    second: lynx_robots_160
+  - first:
+      213: 8793615796114016868
+    second: lynx_robots_161
+  - first:
+      213: -2816482010790640722
+    second: lynx_robots_162
+  - first:
+      213: 6932929813860028462
+    second: lynx_robots_163
+  - first:
+      213: 8723580168029900819
+    second: lynx_robots_164
+  - first:
+      213: -3800534901813582045
+    second: lynx_robots_165
+  - first:
+      213: 767831247352069655
+    second: lynx_robots_166
+  - first:
+      213: -5214089700080533401
+    second: lynx_robots_167
+  - first:
+      213: 7760548511884901067
+    second: lynx_robots_168
+  - first:
+      213: 5084010526711283391
+    second: lynx_robots_169
+  - first:
+      213: -6357104816992228347
+    second: lynx_robots_170
+  - first:
+      213: 6983445187586550396
+    second: lynx_robots_171
+  - first:
+      213: -6977366714118638586
+    second: lynx_robots_172
+  - first:
+      213: 776257700960863308
+    second: lynx_robots_173
+  - first:
+      213: -7384162883881186832
+    second: lynx_robots_174
+  - first:
+      213: 3771276594202596209
+    second: lynx_robots_175
+  - first:
+      213: 7410162138034601124
+    second: lynx_robots_176
+  - first:
+      213: -2784856945856578273
+    second: lynx_robots_177
+  - first:
+      213: -2908884109014283882
+    second: lynx_robots_178
+  - first:
+      213: -5759894080064804613
+    second: lynx_robots_179
+  - first:
+      213: -4613032315353843496
+    second: lynx_robots_180
+  - first:
+      213: 8647837046807413644
+    second: lynx_robots_181
+  - first:
+      213: -6576169507327894244
+    second: lynx_robots_182
+  - first:
+      213: 3501361153790160489
+    second: lynx_robots_183
+  - first:
+      213: -3729873695320380057
+    second: lynx_robots_184
+  - first:
+      213: -8940523535570187385
+    second: lynx_robots_185
+  - first:
+      213: 6255626615964503879
+    second: lynx_robots_186
+  - first:
+      213: -1720963237273883067
+    second: lynx_robots_187
+  - first:
+      213: 4364299934870105787
+    second: lynx_robots_188
+  - first:
+      213: -2556361297179822673
+    second: lynx_robots_189
+  - first:
+      213: -7713026904076796466
+    second: lynx_robots_190
+  - first:
+      213: 5647071090078370316
+    second: lynx_robots_191
+  - first:
+      213: 1799405996762890054
+    second: lynx_robots_192
+  - first:
+      213: 6811763315159157349
+    second: lynx_robots_193
+  - first:
+      213: 2347729435004191204
+    second: lynx_robots_194
+  - first:
+      213: -9154204903004590768
+    second: lynx_robots_195
+  - first:
+      213: 7154803487872458210
+    second: lynx_robots_196
+  - first:
+      213: -335370207544833524
+    second: lynx_robots_197
+  - first:
+      213: -1798334650809179499
+    second: lynx_robots_198
+  - first:
+      213: -5128384732217303303
+    second: lynx_robots_199
+  - first:
+      213: 1969470928886251963
+    second: lynx_robots_200
+  - first:
+      213: 2395795098048663083
+    second: lynx_robots_201
+  - first:
+      213: 2143414031194434444
+    second: lynx_robots_202
+  - first:
+      213: 7351485129765768900
+    second: lynx_robots_203
+  - first:
+      213: -4155740995527682229
+    second: lynx_robots_204
+  - first:
+      213: 8708604531017091850
+    second: lynx_robots_205
+  - first:
+      213: 5363738022480428810
+    second: lynx_robots_206
+  - first:
+      213: -2710463679927177285
+    second: lynx_robots_207
+  - first:
+      213: 4110314725901582682
+    second: lynx_robots_208
+  - first:
+      213: 5638266369774653669
+    second: lynx_robots_209
+  - first:
+      213: -9007038635738026291
+    second: lynx_robots_210
+  - first:
+      213: 7361061837686522993
+    second: lynx_robots_211
+  - first:
+      213: -1651375455418825804
+    second: lynx_robots_212
+  - first:
+      213: -7716559113024795111
+    second: lynx_robots_213
+  - first:
+      213: -7473243817656051221
+    second: lynx_robots_214
+  - first:
+      213: 8966985708470123947
+    second: lynx_robots_215
+  - first:
+      213: -4257671493896638198
+    second: lynx_robots_216
+  - first:
+      213: -234250723883747462
+    second: lynx_robots_217
+  - first:
+      213: -5687390384809249443
+    second: lynx_robots_218
+  - first:
+      213: 997380238865131126
+    second: lynx_robots_219
+  - first:
+      213: -1459826926362655641
+    second: lynx_robots_220
+  - first:
+      213: 843355063739893580
+    second: lynx_robots_221
+  - first:
+      213: -7284146994709120434
+    second: lynx_robots_222
+  - first:
+      213: -5587982715944793934
+    second: lynx_robots_223
+  - first:
+      213: 9158885933301754176
+    second: lynx_robots_224
+  - first:
+      213: -7797090033422306056
+    second: lynx_robots_225
+  - first:
+      213: 7649439973066416383
+    second: lynx_robots_226
+  - first:
+      213: -5089399665476635562
+    second: lynx_robots_227
+  - first:
+      213: -8569410316669928845
+    second: lynx_robots_228
+  - first:
+      213: -3649553053106595255
+    second: lynx_robots_229
+  - first:
+      213: -1614784177839758964
+    second: lynx_robots_230
+  - first:
+      213: -8885994218471297449
+    second: lynx_robots_231
+  - first:
+      213: -585172952025340531
+    second: lynx_robots_232
+  - first:
+      213: 4735839280325427377
+    second: lynx_robots_233
+  - first:
+      213: 2130002404165498048
+    second: lynx_robots_234
+  - first:
+      213: 6596455150568330262
+    second: lynx_robots_235
+  - first:
+      213: -7155823440829489910
+    second: lynx_robots_236
+  - first:
+      213: 4512367937023530311
+    second: lynx_robots_237
+  - first:
+      213: 3673463079393032360
+    second: lynx_robots_238
+  - first:
+      213: -3667362131398490869
+    second: lynx_robots_239
+  - first:
+      213: 8410427568421556241
+    second: lynx_robots_240
+  - first:
+      213: 7554530287021875709
+    second: lynx_robots_241
+  - first:
+      213: -6148382922404875668
+    second: lynx_robots_242
+  - first:
+      213: 1010271462112408431
+    second: lynx_robots_243
+  - first:
+      213: 6305992621788424352
+    second: lynx_robots_244
+  - first:
+      213: 3634441258072335942
+    second: lynx_robots_245
+  - first:
+      213: 3161841743733104119
+    second: lynx_robots_246
+  - first:
+      213: 164802458770625618
+    second: lynx_robots_247
+  - first:
+      213: 8461356605222945590
+    second: lynx_robots_248
+  - first:
+      213: -7040392628201414506
+    second: lynx_robots_249
+  - first:
+      213: 8291703216081579375
+    second: lynx_robots_250
+  - first:
+      213: -7003435613660989393
+    second: lynx_robots_251
+  - first:
+      213: 4131733258129442524
+    second: lynx_robots_252
+  - first:
+      213: -49696225034176254
+    second: lynx_robots_253
+  - first:
+      213: -3255185206437609308
+    second: lynx_robots_254
+  - first:
+      213: 5261663597109044187
+    second: lynx_robots_255
+  - first:
+      213: 2461971776762565214
+    second: lynx_robots_256
+  - first:
+      213: -848649178994074321
+    second: lynx_robots_257
+  - first:
+      213: 6685919731005673097
+    second: lynx_robots_258
+  - first:
+      213: -1718693139155347854
+    second: lynx_robots_259
+  - first:
+      213: 7549816144866297342
+    second: lynx_robots_260
+  - first:
+      213: 1113233109688061731
+    second: lynx_robots_261
+  - first:
+      213: -1116836742060048128
+    second: lynx_robots_262
+  - first:
+      213: 6051562107380797116
+    second: lynx_robots_263
+  - first:
+      213: 4430257796542235690
+    second: lynx_robots_264
+  - first:
+      213: -5531911778183978345
+    second: lynx_robots_265
+  - first:
+      213: -3245607041416444090
+    second: lynx_robots_266
+  - first:
+      213: -8996439418946229628
+    second: lynx_robots_267
+  - first:
+      213: -3674834057908981806
+    second: lynx_robots_268
+  - first:
+      213: 8771144274251339950
+    second: lynx_robots_269
+  - first:
+      213: 3777682681229922135
+    second: lynx_robots_270
+  - first:
+      213: -8041847805739172341
+    second: lynx_robots_271
+  - first:
+      213: -3091819399275297310
+    second: lynx_robots_272
+  - first:
+      213: 4461220330210741953
+    second: lynx_robots_273
+  - first:
+      213: -1840172887125421090
+    second: lynx_robots_274
+  - first:
+      213: 7454805672680956059
+    second: lynx_robots_275
+  - first:
+      213: 3237107560851695121
+    second: lynx_robots_276
+  - first:
+      213: 7597156759093503211
+    second: lynx_robots_277
+  - first:
+      213: 7498254500049408356
+    second: lynx_robots_278
+  - first:
+      213: 4952377922205838935
+    second: lynx_robots_279
+  - first:
+      213: -1473043952415010698
+    second: lynx_robots_280
+  - first:
+      213: 6412512107604329688
+    second: lynx_robots_281
+  - first:
+      213: -4552798619085346555
+    second: lynx_robots_282
+  - first:
+      213: 7384436899498359374
+    second: lynx_robots_283
+  - first:
+      213: 7403831201291013843
+    second: lynx_robots_284
+  - first:
+      213: -1578469532022830469
+    second: lynx_robots_285
+  - first:
+      213: 8744457853413782561
+    second: lynx_robots_286
+  - first:
+      213: -19931878839316662
+    second: lynx_robots_287
+  - first:
+      213: -9596481449911875
+    second: lynx_robots_288
+  - first:
+      213: -7497626384267596092
+    second: lynx_robots_289
+  - first:
+      213: 2962207769521987815
+    second: lynx_robots_290
+  - first:
+      213: 3095539526428174685
+    second: lynx_robots_291
+  - first:
+      213: 7405300132321406760
+    second: lynx_robots_292
+  - first:
+      213: -2539783893747687538
+    second: lynx_robots_293
+  - first:
+      213: -497730431542882405
+    second: lynx_robots_294
+  - first:
+      213: 3580317965493373219
+    second: lynx_robots_295
+  - first:
+      213: -1616044503590269554
+    second: lynx_robots_296
+  - first:
+      213: 8782612437856398153
+    second: lynx_robots_297
+  - first:
+      213: 3478093681839550340
+    second: lynx_robots_298
+  - first:
+      213: 2584392602789250983
+    second: lynx_robots_299
+  - first:
+      213: 6370374995331476880
+    second: lynx_robots_300
+  - first:
+      213: -250307899245681531
+    second: lynx_robots_301
+  - first:
+      213: 734106114068723465
+    second: lynx_robots_302
+  - first:
+      213: 2682210064160558096
+    second: lynx_robots_303
+  - first:
+      213: 367943766306423111
+    second: lynx_robots_304
+  - first:
+      213: 6593723487833985837
+    second: lynx_robots_305
+  - first:
+      213: -4448412665340471696
+    second: lynx_robots_306
+  - first:
+      213: 7171173770950644561
+    second: lynx_robots_307
+  - first:
+      213: -1740173919772271839
+    second: lynx_robots_308
+  - first:
+      213: 6345812408006678047
+    second: lynx_robots_309
+  - first:
+      213: -4217936822472280575
+    second: lynx_robots_310
+  - first:
+      213: 3206396373008709355
+    second: lynx_robots_311
+  - first:
+      213: -3046743474282533848
+    second: lynx_robots_312
+  - first:
+      213: 3555387774660855436
+    second: lynx_robots_313
+  - first:
+      213: 5512029458723333667
+    second: lynx_robots_314
+  - first:
+      213: -4661177917842961783
+    second: lynx_robots_315
+  - first:
+      213: -4968032925195435064
+    second: lynx_robots_316
+  - first:
+      213: 547752373697184983
+    second: lynx_robots_317
+  - first:
+      213: -8691594854914393943
+    second: lynx_robots_318
+  - first:
+      213: 3040230748088439200
+    second: lynx_robots_319
+  - first:
+      213: 4096088658457628371
+    second: lynx_robots_320
+  - first:
+      213: 3975329787879740844
+    second: lynx_robots_321
+  - first:
+      213: -5813411251348756555
+    second: lynx_robots_322
+  - first:
+      213: -6207862649456437792
+    second: lynx_robots_323
+  - first:
+      213: 2632670503795767455
+    second: lynx_robots_324
+  - first:
+      213: 3453004032433473139
+    second: lynx_robots_325
+  - first:
+      213: 834256308190609930
+    second: lynx_robots_326
+  - first:
+      213: -8455043689000722870
+    second: lynx_robots_327
+  - first:
+      213: 4860406903379859694
+    second: lynx_robots_328
+  - first:
+      213: -4210827270672921458
+    second: lynx_robots_329
+  - first:
+      213: 2984059313102676371
+    second: lynx_robots_330
+  - first:
+      213: 4799846128270732195
+    second: lynx_robots_331
+  - first:
+      213: -4524984020983542742
+    second: lynx_robots_332
+  - first:
+      213: -2985040099268694107
+    second: lynx_robots_333
+  - first:
+      213: -3252076931818389020
+    second: lynx_robots_334
+  - first:
+      213: 2615727358301860
+    second: lynx_robots_335
+  - first:
+      213: 6707205410462076578
+    second: lynx_robots_336
+  - first:
+      213: -1421266573433193163
+    second: lynx_robots_337
+  - first:
+      213: -5630377898641024477
+    second: lynx_robots_338
+  - first:
+      213: 6960186108405991833
+    second: lynx_robots_339
+  - first:
+      213: 4943596418756403576
+    second: lynx_robots_340
+  - first:
+      213: -8027428681126108924
+    second: lynx_robots_341
+  - first:
+      213: -6889009366186300711
+    second: lynx_robots_342
+  - first:
+      213: -1381576715892986380
+    second: lynx_robots_343
+  - first:
+      213: 8266700931114904111
+    second: lynx_robots_344
+  - first:
+      213: 7021825715745536805
+    second: lynx_robots_345
+  - first:
+      213: -6335219428275062466
+    second: lynx_robots_346
+  - first:
+      213: 1245521882340584680
+    second: lynx_robots_347
+  - first:
+      213: -2216169459647776640
+    second: lynx_robots_348
+  - first:
+      213: -5736070095668061793
+    second: lynx_robots_349
+  - first:
+      213: -7859771302475697473
+    second: lynx_robots_350
+  - first:
+      213: 7254026056531127555
+    second: lynx_robots_351
+  - first:
+      213: 764465693511964651
+    second: lynx_robots_352
+  - first:
+      213: 3288425139806299995
+    second: lynx_robots_353
+  - first:
+      213: 8077395848715623368
+    second: lynx_robots_354
+  - first:
+      213: -2969416251792849421
+    second: lynx_robots_355
+  - first:
+      213: 5238093568638400773
+    second: lynx_robots_356
+  - first:
+      213: -1112428079356967019
+    second: lynx_robots_357
+  - first:
+      213: 5425657656384247001
+    second: lynx_robots_358
+  - first:
+      213: -661023148581721806
+    second: lynx_robots_359
+  - first:
+      213: 3394422600322931280
+    second: lynx_robots_360
+  - first:
+      213: 7002914987482702601
+    second: lynx_robots_361
+  - first:
+      213: -4089187122531722095
+    second: lynx_robots_362
+  - first:
+      213: 6502620002861097617
+    second: lynx_robots_363
+  - first:
+      213: 2692592237369050917
+    second: lynx_robots_364
+  - first:
+      213: -4276872007483020658
+    second: lynx_robots_365
+  - first:
+      213: -3379915874412336477
+    second: lynx_robots_366
+  - first:
+      213: 7434205491670772128
+    second: lynx_robots_367
+  - first:
+      213: 5089498843600571058
+    second: lynx_robots_368
+  - first:
+      213: -3491806899270108138
+    second: lynx_robots_369
+  - first:
+      213: 8165279129887712753
+    second: lynx_robots_370
+  - first:
+      213: -5121208068457661227
+    second: lynx_robots_371
+  - first:
+      213: 4469654488897509551
+    second: lynx_robots_372
+  - first:
+      213: -5788183251758606046
+    second: lynx_robots_373
+  - first:
+      213: -7497503893041848826
+    second: lynx_robots_374
+  - first:
+      213: -2890146954525745201
+    second: lynx_robots_375
+  - first:
+      213: 4320850664330036055
+    second: lynx_robots_376
+  - first:
+      213: -3391774951772705608
+    second: lynx_robots_377
+  - first:
+      213: -4310173642428886069
+    second: lynx_robots_378
+  - first:
+      213: 3354079881128629636
+    second: lynx_robots_379
+  - first:
+      213: -6334290767214548047
+    second: lynx_robots_380
+  - first:
+      213: -7601649740126843429
+    second: lynx_robots_381
+  - first:
+      213: -7882725100066841517
+    second: lynx_robots_382
+  - first:
+      213: 7115433662579048274
+    second: lynx_robots_383
+  - first:
+      213: -5413304860941293252
+    second: lynx_robots_384
+  - first:
+      213: -3386628701315067206
+    second: lynx_robots_385
+  - first:
+      213: -8622444669865816143
+    second: lynx_robots_386
+  - first:
+      213: -2934626042551500179
+    second: lynx_robots_387
+  - first:
+      213: 3421470112887407549
+    second: lynx_robots_388
+  - first:
+      213: 6292386159106259425
+    second: lynx_robots_389
+  - first:
+      213: 7315288243730480053
+    second: lynx_robots_390
+  - first:
+      213: 7813916917645597475
+    second: lynx_robots_391
+  - first:
+      213: 653185583361665170
+    second: lynx_robots_392
+  - first:
+      213: -3189309821108880034
+    second: lynx_robots_393
+  - first:
+      213: 3918778356503025765
+    second: lynx_robots_394
+  - first:
+      213: -2211605610510126930
+    second: lynx_robots_395
+  - first:
+      213: -867176916988659604
+    second: lynx_robots_396
+  - first:
+      213: -8245699964078871168
+    second: lynx_robots_397
+  - first:
+      213: -508702557565832288
+    second: lynx_robots_398
+  - first:
+      213: -5684047545214215799
+    second: lynx_robots_399
+  - first:
+      213: 5618793766637887315
+    second: lynx_robots_400
+  - first:
+      213: -3080021242475376781
+    second: lynx_robots_401
+  - first:
+      213: 5882789952232359777
+    second: lynx_robots_402
+  - first:
+      213: 7512787593368686119
+    second: lynx_robots_403
+  - first:
+      213: -6073537968082649862
+    second: lynx_robots_404
+  - first:
+      213: 969886751614882720
+    second: lynx_robots_405
+  - first:
+      213: 7658032040282797600
+    second: lynx_robots_406
+  - first:
+      213: -7165876546325209209
+    second: lynx_robots_407
+  - first:
+      213: -9085625343591624254
+    second: lynx_robots_408
+  - first:
+      213: -6322017254370346492
+    second: lynx_robots_409
+  - first:
+      213: 1626206088864406809
+    second: lynx_robots_410
+  - first:
+      213: -2061000719780758392
+    second: lynx_robots_411
+  - first:
+      213: 7108176761564783598
+    second: lynx_robots_412
+  - first:
+      213: -4641262377920765494
+    second: lynx_robots_413
+  - first:
+      213: 463261232968096016
+    second: lynx_robots_414
+  - first:
+      213: 4928182412608259240
+    second: lynx_robots_415
+  - first:
+      213: -7841730339742039699
+    second: lynx_robots_416
+  - first:
+      213: -1490164635900704075
+    second: lynx_robots_417
+  - first:
+      213: 1673445062189604854
+    second: lynx_robots_418
+  - first:
+      213: -929154653753324295
+    second: lynx_robots_419
+  - first:
+      213: 7056433684222923347
+    second: lynx_robots_420
+  - first:
+      213: 1478896988513263018
+    second: lynx_robots_421
+  - first:
+      213: -1103010379713954573
+    second: lynx_robots_422
+  - first:
+      213: -4001024261571511489
+    second: lynx_robots_423
+  - first:
+      213: -2556790061064448747
+    second: lynx_robots_424
+  - first:
+      213: -5914393476692876685
+    second: lynx_robots_425
+  - first:
+      213: 3531191963743198756
+    second: lynx_robots_426
+  - first:
+      213: -554458002490267474
+    second: lynx_robots_427
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: lynx_robots_0
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 51
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46da4d9d8b03a7ee0800000000000000
+      internalID: -1262643175037293212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_1
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 51
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 329c7e2d9d20e9750800000000000000
+      internalID: 6313486862189578531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_2
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 56
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36095606afe501ed0800000000000000
+      internalID: -2445350168210075549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_3
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 58
+        width: 26
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b88abde103f1850800000000000000
+      internalID: 6349846908708096872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_4
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 56
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf6867a8a0ca8ea0800000000000000
+      internalID: -5869667333728342092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foreground2
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 471
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84bfd7a7a9bdce980800000000000000
+      internalID: -8508184139483186360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Foreground1
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 472
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ccc005c25fdec120800000000000000
+      internalID: 2436129995039493314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: foraground4
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 495
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e15c7d2b3880b910800000000000000
+      internalID: 1851129234596844005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: espinhos
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 495
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0b23e501549daa80800000000000000
+      internalID: -8453937849792517362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_9
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 439
+        width: 10
+        height: 66
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e1cdc256c6a19f00800000000000000
+      internalID: 1121861152914915810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_10
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 471
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5f7660c8ddc6fd0800000000000000
+      internalID: -2347257712294234709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_11
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 471
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f555eab46610371c0800000000000000
+      internalID: -4507257263199726241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_12
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 471
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 545bb07b22dae6490800000000000000
+      internalID: -7751067544046553787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_13
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 471
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea5a9738217226d10800000000000000
+      internalID: 2117297735286236590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: foreground3
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 471
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce15b2209028ec10800000000000000
+      internalID: 2082950631088529088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_17
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 439
+        width: 92
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d5a789dd9ee85dd0800000000000000
+      internalID: -2496983631650118188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_19
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 439
+        width: 66
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07ecc740dab600dc0800000000000000
+      internalID: -3674818905085522320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_20
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 455
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56008ba8e45f4ede0800000000000000
+      internalID: -1304648274347032475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_21
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 431
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf822c986cd20ad50800000000000000
+      internalID: 6746442572538980604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_22
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 431
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37bed8b0087ef80f0800000000000000
+      internalID: -1112416045801542797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_23
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 431
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e674b0cd1646a410800000000000000
+      internalID: 1487953820493575912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_24
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 431
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ce7f3484657acf20800000000000000
+      internalID: 3443693939654098630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_27
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 440
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdded99ed059fe5a0800000000000000
+      internalID: -6489804651031040548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_28
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 442
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0974d8ffa3ae56d90800000000000000
+      internalID: -7105015297990637680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_29
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 441
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f24728a3d61f7e70800000000000000
+      internalID: 9115029269136229111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_30
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 443
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35076cf915ea4c820800000000000000
+      internalID: 2937664522548572243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_31
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 441
+        width: 34
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47294a47236f32e20800000000000000
+      internalID: 3324771646495298164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_32
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 407
+        width: 8
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94d09991a1db64170800000000000000
+      internalID: 8162419294451862857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_34
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 407
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b60d37e835a3009f0800000000000000
+      internalID: -504339027718844309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_37
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 415
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 649b2857f80dbd300800000000000000
+      internalID: 278045116583819590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_38
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 420
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b74c2729ddf308c00800000000000000
+      internalID: 900790146351416443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_39
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 423
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b7b6920db04bc20800000000000000
+      internalID: 3221212622152760182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_40
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 407
+        width: 50
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d2e0364041fdb10800000000000000
+      internalID: 2008345967904828794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_42
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 407
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a565fc0ebb3c36f0800000000000000
+      internalID: -703621754329406039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_43
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 407
+        width: 18
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a28840bb059d420800000000000000
+      internalID: 2655242219476757056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_44
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 407
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4983329f2f9e45b30800000000000000
+      internalID: 4275299176052635796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_45
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 407
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 782ed82d2cc24e9a0800000000000000
+      internalID: -6204785171341909369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_46
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 411
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56d2461a5b842cdf0800000000000000
+      internalID: -161486691697939099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_47
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 411
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1453216e5238ef170800000000000000
+      internalID: 8214146969167344961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_48
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 407
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 397abba022510b180800000000000000
+      internalID: -9101751610962630765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_49
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 407
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e42943b21c642a0800000000000000
+      internalID: -6753498199885722075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_50
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 407
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8bbec3da1c9a3a0800000000000000
+      internalID: -6653574024667613002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_51
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 407
+        width: 26
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53a0849fc94e880c0800000000000000
+      internalID: -4573154058746459595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_52
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 407
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 243025c1cbdd89100800000000000000
+      internalID: 115085590496674626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_53
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 407
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 907b40e5efb087090800000000000000
+      internalID: -8036660347915684087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_54
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 407
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ffd89b32ad83da20800000000000000
+      internalID: 3085965897603014642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_55
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 407
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 818edb582e52cd090800000000000000
+      internalID: -8008484382534932456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_56
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 407
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df4d12b7ca65da70800000000000000
+      internalID: 8851098048585879504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_57
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 407
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d56f5ef2dd5560b0800000000000000
+      internalID: -5736075389594278448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_58
+      rect:
+        serializedVersion: 2
+        x: 363
+        y: 407
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ec9909a1465972e0800000000000000
+      internalID: -2127574508947006233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_59
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 407
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd3c9d877cd3da350800000000000000
+      internalID: 6029543403054285787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_60
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 407
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecec06bc5f3f23bd0800000000000000
+      internalID: -2651788993563144498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_61
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 407
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ea11145c6a8ca470800000000000000
+      internalID: 8407246802265381602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_62
+      rect:
+        serializedVersion: 2
+        x: 399
+        y: 399
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 386b2643015622c50800000000000000
+      internalID: 6638979920970299011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_63
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 408
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7a63f70bb89ff000800000000000000
+      internalID: 71944048120916603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_64
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 399
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f87f458a8d239ade0800000000000000
+      internalID: -1321469109538064497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_65
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 399
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2da5a7a5e70b1650800000000000000
+      internalID: 6204561594574548268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_66
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 399
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5d00d8824b7f8010800000000000000
+      internalID: 1193307951969865053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_67
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 383
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc71b8947daa57d0800000000000000
+      internalID: -2928837891361506089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_70
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 399
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8191b6517c9da5a0800000000000000
+      internalID: -6508373875880783476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_71
+      rect:
+        serializedVersion: 2
+        x: 230
+        y: 399
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce80ee8296e2daa0800000000000000
+      internalID: -6137589825015869759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_72
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 399
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf3dd6fe13e313d0800000000000000
+      internalID: -3236993985019035718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_73
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 399
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23ba18ab8f95a54f0800000000000000
+      internalID: -839259455735354574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_74
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 399
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4da7139386d15a240800000000000000
+      internalID: 4802276911133850324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_75
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 399
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14ebe900f8c4eb9c0800000000000000
+      internalID: -3909603249436574143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_76
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 399
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 451567264371db5f0800000000000000
+      internalID: -739409250061233836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_77
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 399
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbb3e890069467e20800000000000000
+      internalID: 3347944049822546879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_78
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 399
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a72a64ec2f2b78e60800000000000000
+      internalID: 7964531221940576890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_79
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 399
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1251791e364d58420800000000000000
+      internalID: 2631743082719548705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_80
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 399
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97e4de96d47bc83a0800000000000000
+      internalID: -6661748205670281607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_81
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 399
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e53012ba8cfc930800000000000000
+      internalID: 4165768817659829848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_82
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 399
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9686715cfb4dc0f30800000000000000
+      internalID: 4543240044220475497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_83
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 399
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff8ef6b6c0b89a040800000000000000
+      internalID: 4659408174949853439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_84
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 400
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73771017606d4d120800000000000000
+      internalID: 2437808621468350263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_85
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 399
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d268709b61237140800000000000000
+      internalID: 4716149980656067288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_86
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 399
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaba4e6b89bcc0650800000000000000
+      internalID: 6200554643746237354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_89
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 383
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bec2ebd359bc19a0800000000000000
+      internalID: -6260925612129333582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_90
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 383
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1b32387164152420800000000000000
+      internalID: 2604510368364641055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_91
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 383
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 743285eb57514f030800000000000000
+      internalID: 3527468003586745159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_92
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 383
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d78d0650df527cb70800000000000000
+      internalID: 8919139355677743229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_93
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 369
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8df8dfd76e61dbcf0800000000000000
+      internalID: -235006426341339176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_102
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 378
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c057214ac9a44e0d0800000000000000
+      internalID: -3394506182502484724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_103
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 361
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1316dd68cc4f39ad0800000000000000
+      internalID: -2696542592591634127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_104
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 337
+        width: 36
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dab3f499c17114a0800000000000000
+      internalID: -6624388466283922732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_105
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 378
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6028b7c2ff1fa2b90800000000000000
+      internalID: -7265728970543627770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_106
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 361
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc39852b68d2d980800000000000000
+      internalID: -8515505990701335370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_107
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 337
+        width: 36
+        height: 46
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7088d58b80da71050800000000000000
+      internalID: 5771271700463060999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_110
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 369
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0996bcf694bc05d60800000000000000
+      internalID: 7877019264539650448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_111
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 369
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1089c749c2e5c70800000000000000
+      internalID: 8961649324770984358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_112
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 369
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0726ec6c7e9f93a20800000000000000
+      internalID: 3042737797133656688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_113
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 369
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47eb917c2520d48d0800000000000000
+      internalID: -2860627633759469964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_114
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 369
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5833bcc74d36d3950800000000000000
+      internalID: 6430405607232844677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_115
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 369
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8c0fcac0aa39dc10800000000000000
+      internalID: 2078757165279939725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_116
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 369
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a6cf51a780ae510800000000000000
+      internalID: 1579083939794676361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_117
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 369
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd7e4fe72fbae9aa0800000000000000
+      internalID: -6152290982941104164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_118
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 369
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b63a294abf9e2e4a0800000000000000
+      internalID: -6565428039745625237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_119
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 369
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9bd89c0c3886f70800000000000000
+      internalID: 9180732704433224174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_120
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 369
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6d7c96665f989af0800000000000000
+      internalID: -389386174330012305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robo_IDLE0
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 353
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88338c4d360f79710800000000000000
+      internalID: 1700091695917970312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robo_IDLE1
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 353
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf557498df10e0e0800000000000000
+      internalID: -2242757599366389829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robo_IDLE3
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 353
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2daf9ebcf0301bf40800000000000000
+      internalID: 5742374366254594770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robo_IDLE4
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 353
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e363a7feca31210800000000000000
+      internalID: 1302574861787741826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_126
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 370
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00ee87628e366d780800000000000000
+      internalID: -8658623384844177920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_127
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 370
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fe15e7a5cf657a00800000000000000
+      internalID: 753631407370477300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_128
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 353
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7b812600dff17300800000000000000
+      internalID: 248260723403230077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_129
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 353
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb7f5f5f1b6326d0800000000000000
+      internalID: -3016449542919848969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_130
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 353
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb3320fe1f2f6d90800000000000000
+      internalID: -7102406277415617557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_131
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 353
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82ef27bb231eede50800000000000000
+      internalID: 6836148892404481576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_132
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 353
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a7c601624a217dd0800000000000000
+      internalID: -2490162654375131229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_133
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 353
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6001ef8df5a48150800000000000000
+      internalID: 5874002322457165932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_134
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 353
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f28ed49f42b29690800000000000000
+      internalID: -7596813566550834441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_135
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 353
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82512d99ac9a20150800000000000000
+      internalID: 5837414754654754088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_136
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 353
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 677d8aff8f7aebaf0800000000000000
+      internalID: -378680630769559690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_137
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 353
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec1f69c7a55710330800000000000000
+      internalID: 3675347802408808910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_138
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 353
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db84c1da8b7c153d0800000000000000
+      internalID: -3219572662600972099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_139
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 353
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f29296695b1e3c50800000000000000
+      internalID: 6646780170832351984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robo_IDLE2
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 353
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b261bf9a9415440800000000000000
+      internalID: 4922796862103497482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_146
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 338
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 297a9c5c7196af610800000000000000
+      internalID: 1655751363835570066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_147
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 360
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98c709b56a030e40800000000000000
+      internalID: 5621348191900780698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_148
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 351
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c624d8b75636fa40800000000000000
+      internalID: 5401564553468454596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_149
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 338
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40e3f6fb3258760e0800000000000000
+      internalID: -2276704698030408188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_150
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 360
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c58f9e3d93eaeed40800000000000000
+      internalID: 5615617348769282140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_151
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 351
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29ba420a671fa0b40800000000000000
+      internalID: 5407399794406894482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robo_RUN0
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 333
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47eb16db0aceb7f90800000000000000
+      internalID: -6954705024427377036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robo_RUN1
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 335
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e261a40de9e1e30800000000000000
+      internalID: 4476189697086205504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robo_RUN2
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 333
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e54cdbd1ea9e7e5b0800000000000000
+      internalID: -5339041899191876514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robo_RUN3
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 333
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c28316b77e53b82d0800000000000000
+      internalID: -3275465035658217428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_161
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 336
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ac3aad9f2390a70800000000000000
+      internalID: 8793615796114016868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_162
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 336
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea3cb869888d9e8d0800000000000000
+      internalID: -2816482010790640722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_163
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 337
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2097d7fee6b63060800000000000000
+      internalID: 6932929813860028462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_164
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 337
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 310901d71f1601970800000000000000
+      internalID: 8723580168029900819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_165
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 337
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3276de494a9c14bc0800000000000000
+      internalID: -3800534901813582045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_166
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 337
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e7dd98372e7aa00800000000000000
+      internalID: 767831247352069655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_167
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 337
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7604daf0b05d3a7b0800000000000000
+      internalID: -5214089700080533401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_168
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 337
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcaf51121c103bb60800000000000000
+      internalID: 7760548511884901067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_169
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 337
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbef8f643a80e8640800000000000000
+      internalID: 5084010526711283391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_170
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 337
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50ce04fa9d607c7a0800000000000000
+      internalID: -6357104816992228347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_171
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 337
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7ae182f56e2ae060800000000000000
+      internalID: 6983445187586550396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_172
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 337
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 604f251f0f96b2f90800000000000000
+      internalID: -6977366714118638586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_173
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 337
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c440fe72442d5ca00800000000000000
+      internalID: 776257700960863308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_174
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 337
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f943a6eafe268990800000000000000
+      internalID: -7384162883881186832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_175
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 327
+        width: 4
+        height: 5
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 173d033d414465430800000000000000
+      internalID: 3771276594202596209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_199
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 319
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fe96a4e14154d8b0800000000000000
+      internalID: -5128384732217303303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_200
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 323
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb149b70067f45b10800000000000000
+      internalID: 1969470928886251963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_201
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 321
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2e00ddb2f29f3120800000000000000
+      internalID: 2395795098048663083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_202
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 319
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8baeef74bfeebd10800000000000000
+      internalID: 2143414031194434444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_203
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 319
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce414396c8b50660800000000000000
+      internalID: 7351485129765768900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_204
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 319
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b475b072597d356c0800000000000000
+      internalID: -4155740995527682229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_205
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 323
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0b81a84ead2bd870800000000000000
+      internalID: 8708604531017091850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_206
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 321
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0fb33a2053df6a40800000000000000
+      internalID: 5363738022480428810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_207
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 319
+        width: 40
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbfa75dc4af726ad0800000000000000
+      internalID: -2710463679927177285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_208
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 319
+        width: 22
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a51cb604775ca0930800000000000000
+      internalID: 4110314725901582682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_209
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 321
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e01377f3652f3e40800000000000000
+      internalID: 5638266369774653669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_210
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 321
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcead960512900380800000000000000
+      internalID: -9007038635738026291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_211
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 321
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1744df4adbeb72660800000000000000
+      internalID: 7361061837686522993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_212
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 321
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b346fcc5c22519e0800000000000000
+      internalID: -1651375455418825804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_213
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 321
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91e8adbee5649e490800000000000000
+      internalID: -7716559113024795111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_214
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 321
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be91ab0c754b94890800000000000000
+      internalID: -7473243817656051221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_215
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 321
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: badbd532ef1217c70800000000000000
+      internalID: 8966985708470123947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_216
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 321
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a01fbfb9556b9e4c0800000000000000
+      internalID: -4257671493896638198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_217
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 321
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a77f78e2536cfbcf0800000000000000
+      internalID: -234250723883747462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_218
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 321
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d55f87ef3945211b0800000000000000
+      internalID: -5687390384809249443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_219
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 321
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 676ec8bfa0867dd00800000000000000
+      internalID: 997380238865131126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_220
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 321
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7648a9c1527adbbe0800000000000000
+      internalID: -1459826926362655641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robo_JUMP0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 305
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b88615835f7372b0800000000000000
+      internalID: -5587982715944793934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robo_JUMP1
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 305
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 049e5c00b36ea1f70800000000000000
+      internalID: 9158885933301754176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robo_JUMP2MID
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 306
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f4ff14eceb2bc390800000000000000
+      internalID: -7797090033422306056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robo_JUMP3Fall
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 305
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff02c458025482a60800000000000000
+      internalID: 7649439973066416383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robo_JUMP4GROUND
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 305
+        width: 26
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 654f54318f1de59b0800000000000000
+      internalID: -5089399665476635562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robo_JUMP4Ground2
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 305
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a325c38b6531980800000000000000
+      internalID: -8569410316669928845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_229
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 265
+        width: 7
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94a93a895de2a5dc0800000000000000
+      internalID: -3649553053106595255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robo_Attack0
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 285
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85ec5eec4c01e7f0800000000000000
+      internalID: -585172952025340531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robo_Attack1
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 285
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b08321ebb419b140800000000000000
+      internalID: 4735839280325427377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robo_Attack2
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 285
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c4330fb6e94f8d10800000000000000
+      internalID: 2130002404165498048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Robo_Attack3
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 285
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 614db6a82015b8b50800000000000000
+      internalID: 6596455150568330262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_241
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 265
+        width: 10
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df16eda354517d860800000000000000
+      internalID: 7554530287021875709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_242
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 265
+        width: 8
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c62bafebe4e8caaa0800000000000000
+      internalID: -6148382922404875668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_243
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 265
+        width: 18
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f63bce9ca84350e00800000000000000
+      internalID: 1010271462112408431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_244
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 265
+        width: 15
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a8eee101e2638750800000000000000
+      internalID: 6305992621788424352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_245
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 265
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 646ec607111207230800000000000000
+      internalID: 3634441258072335942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_246
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 265
+        width: 15
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd9633505e11eb20800000000000000
+      internalID: 3161841743733104119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_247
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 265
+        width: 10
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 254522d86fe794200800000000000000
+      internalID: 164802458770625618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_248
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 265
+        width: 7
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63308349007cc6570800000000000000
+      internalID: 8461356605222945590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_249
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 265
+        width: 9
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 690a6ccc4308b4e90800000000000000
+      internalID: -7040392628201414506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_250
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 265
+        width: 11
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6da189c42c021370800000000000000
+      internalID: 8291703216081579375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_251
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 265
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f28ba684a6ccece90800000000000000
+      internalID: -7003435613660989393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_252
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 265
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd60975e18dd65930800000000000000
+      internalID: 4131733258129442524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_253
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 265
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 209f820fb817f4ff0800000000000000
+      internalID: -49696225034176254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_255
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 265
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd3e9410a2f250940800000000000000
+      internalID: 5261663597109044187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_256
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 265
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5258f0794eaa2220800000000000000
+      internalID: 2461971776762565214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_257
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 265
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2d912b611ef834f0800000000000000
+      internalID: -848649178994074321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_258
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 265
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98e4e53629829cc50800000000000000
+      internalID: 6685919731005673097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_266
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 265
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 647cddf779945f2d0800000000000000
+      internalID: -3245607041416444090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_267
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 265
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48a636e730a362380800000000000000
+      internalID: -8996439418946229628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_268
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 265
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dfe3d9f4ed500dc0800000000000000
+      internalID: -3674834057908981806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_270
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 225
+        width: 7
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75fcad032660d6430800000000000000
+      internalID: 3777682681229922135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_283
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 225
+        width: 10
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4af2e45c3aca7660800000000000000
+      internalID: 7384436899498359374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_284
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 225
+        width: 8
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de87e91041bfb660800000000000000
+      internalID: 7403831201291013843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_285
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 225
+        width: 18
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7a800fd256281ae0800000000000000
+      internalID: -1578469532022830469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_286
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 225
+        width: 15
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1247a1a661e8a5970800000000000000
+      internalID: 8744457853413782561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_287
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 225
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f8312df0039bff0800000000000000
+      internalID: -19931878839316662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_288
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 225
+        width: 15
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db9951c0d08eddff0800000000000000
+      internalID: -9596481449911875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_289
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 225
+        width: 10
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce2223178413f790800000000000000
+      internalID: -7497626384267596092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_290
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 225
+        width: 7
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0a24d9540eb1920800000000000000
+      internalID: 2962207769521987815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_291
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 225
+        width: 9
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d59aee46cc095fa20800000000000000
+      internalID: 3095539526428174685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_292
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 225
+        width: 11
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82fab224c39e4c660800000000000000
+      internalID: 7405300132321406760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_293
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 225
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f19e64100e0ccd0800000000000000
+      internalID: -2539783893747687538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_294
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 225
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9f0cf14fc4b719f0800000000000000
+      internalID: -497730431542882405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_295
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 225
+        width: 28
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3298e246838dfa130800000000000000
+      internalID: 3580317965493373219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_298
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 228
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48fa391a6cba44030800000000000000
+      internalID: 3478093681839550340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_299
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 228
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a78669216b9dd320800000000000000
+      internalID: 2584392602789250983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_300
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 228
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09d63ca7e4e186850800000000000000
+      internalID: 6370374995331476880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_301
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 228
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 584acf4ba4ab68cf0800000000000000
+      internalID: -250307899245681531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_302
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 228
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 907328c0f91103a00800000000000000
+      internalID: 734106114068723465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_307
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 225
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1539c18dc80258360800000000000000
+      internalID: 7171173770950644561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_308
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 225
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b13903a09a9d7e0800000000000000
+      internalID: -1740173919772271839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_309
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 225
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f16118673cad01850800000000000000
+      internalID: 6345812408006678047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_312
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 207
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82c66a5d3fac7b5d0800000000000000
+      internalID: -3046743474282533848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_313
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 209
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c864d630856475130800000000000000
+      internalID: 3555387774660855436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_314
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 207
+        width: 20
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32661b6b699ae7c40800000000000000
+      internalID: 5512029458723333667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_315
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 207
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a4314316b205fb0800000000000000
+      internalID: -4661177917842961783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_319
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 209
+        width: 130
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a1180fe1c1113a20800000000000000
+      internalID: 3040230748088439200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_346
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 177
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e39f283de77c418a0800000000000000
+      internalID: -6335219428275062466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_347
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 177
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ece2ec8d8bf84110800000000000000
+      internalID: 1245521882340584680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_348
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 178
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088ff934e959e31e0800000000000000
+      internalID: -2216169459647776640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_349
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 177
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f99d6f493a26560b0800000000000000
+      internalID: -5736070095668061793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_350
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 177
+        width: 26
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2702ca4ab7ce290800000000000000
+      internalID: -7859771302475697473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_351
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 177
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30d27f2d34a7ba460800000000000000
+      internalID: 7254026056531127555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_354
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 155
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cbd8e08abca81070800000000000000
+      internalID: 8077395848715623368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_355
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 155
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f58d91d6a38ac6d0800000000000000
+      internalID: -2969416251792849421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_356
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 155
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50933fa195271b840800000000000000
+      internalID: 5238093568638400773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_357
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 155
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59702c34e8cdf80f0800000000000000
+      internalID: -1112428079356967019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_364
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 133
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5274b59bf520e5520800000000000000
+      internalID: 2692592237369050917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_365
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 133
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8aa92ca19f75a4c0800000000000000
+      internalID: -4276872007483020658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_366
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 133
+        width: 25
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aae2f67b602811d0800000000000000
+      internalID: -3379915874412336477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_367
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 133
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a96b4ea18a9b2760800000000000000
+      internalID: 7434205491670772128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_380
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 91
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bbe3249b141818a0800000000000000
+      internalID: -6334290767214548047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_381
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 91
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdd8ccc26d3818690800000000000000
+      internalID: -7601649740126843429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_383
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 85
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25f71e887391fb260800000000000000
+      internalID: 7115433662579048274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_384
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 92
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c39e2bee8e310e4b0800000000000000
+      internalID: -5413304860941293252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_385
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 90
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab219f7a3274001d0800000000000000
+      internalID: -3386628701315067206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_386
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 91
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bf0035a14ce65880800000000000000
+      internalID: -8622444669865816143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_387
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 94
+        width: 27
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d628b11a92d1647d0800000000000000
+      internalID: -2934626042551500179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_388
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 106
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db30540a0f08b7f20800000000000000
+      internalID: 3421470112887407549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_392
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 98
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 298adacc3d4901900800000000000000
+      internalID: 653185583361665170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_393
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 61
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5df32a8d9b4db3d0800000000000000
+      internalID: -3189309821108880034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_394
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 51
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5681ad4172c426630800000000000000
+      internalID: 3918778356503025765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_395
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 51
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea078423a6cce41e0800000000000000
+      internalID: -2211605610510126930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_396
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 54
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c68f871403b27f3f0800000000000000
+      internalID: -867176916988659604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_397
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 52
+        width: 29
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08da0acf193619d80800000000000000
+      internalID: -8245699964078871168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_411
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 30
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88cb4a7d3cad563e0800000000000000
+      internalID: -2061000719780758392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_412
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 30
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee361c99a1155a260800000000000000
+      internalID: 7108176761564783598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_413
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 21
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac1e5ae257ce69fb0800000000000000
+      internalID: -4641262377920765494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_414
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 20
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 019d54d03a5dd6600800000000000000
+      internalID: 463261232968096016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_415
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 17
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a4c7db2bcb646440800000000000000
+      internalID: 4928182412608259240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_416
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 16
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d61c543adc39c2390800000000000000
+      internalID: -7841730339742039699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_417
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 16
+        width: 29
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ba0a4ca82fd15be0800000000000000
+      internalID: -1490164635900704075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_418
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 19
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff51f2fa65493710800000000000000
+      internalID: 1673445062189604854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_419
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 30
+        width: 30
+        height: 20
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fcc1a9e3cafa13f0800000000000000
+      internalID: -929154653753324295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_420
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 20
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35255399c0d7de160800000000000000
+      internalID: 7056433684222923347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_421
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 20
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad5abbb9f8168410800000000000000
+      internalID: 1478896988513263018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_422
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 21
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fcb49557e151b0f0800000000000000
+      internalID: -1103010379713954573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_423
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 35
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b7f47e1a18978c0800000000000000
+      internalID: -4001024261571511489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_424
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 30
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51511056cf4748cd0800000000000000
+      internalID: -2556790061064448747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_425
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 22
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37265dff77adbeda0800000000000000
+      internalID: -5914393476692876685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_426
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 26
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e90a8c160510130800000000000000
+      internalID: 3531191963743198756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_427
+      rect:
+        serializedVersion: 2
+        x: 304
+        y: 23
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea8e1b6626b2e48f0800000000000000
+      internalID: -554458002490267474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_122
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 90
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d009a143f4103bd449b96e121adcdbf8
+      internalID: -1147029037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: lynx_robots_123
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 57
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2800f9316719ace4583e3ead08c0791d
+      internalID: 1770259749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 453c1f344610d9746acf73a674702d38
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Foreground1: 2436129995039493314
+      Foreground2: -8508184139483186360
+      Robo_Attack0: -585172952025340531
+      Robo_Attack1: 4735839280325427377
+      Robo_Attack2: 2130002404165498048
+      Robo_Attack3: 6596455150568330262
+      Robo_IDLE0: 1700091695917970312
+      Robo_IDLE1: -2242757599366389829
+      Robo_IDLE2: 4922796862103497482
+      Robo_IDLE3: 5742374366254594770
+      Robo_IDLE4: 1302574861787741826
+      Robo_JUMP0: -5587982715944793934
+      Robo_JUMP1: 9158885933301754176
+      Robo_JUMP2MID: -7797090033422306056
+      Robo_JUMP3Fall: 7649439973066416383
+      Robo_JUMP4GROUND: -5089399665476635562
+      Robo_JUMP4Ground2: -8569410316669928845
+      Robo_RUN0: -6954705024427377036
+      Robo_RUN1: 4476189697086205504
+      Robo_RUN2: -5339041899191876514
+      Robo_RUN3: -3275465035658217428
+      espinhos: -8453937849792517362
+      foraground4: 1851129234596844005
+      foreground3: 2082950631088529088
+      lynx_robots_0: -1262643175037293212
+      lynx_robots_1: 6313486862189578531
+      lynx_robots_10: -2347257712294234709
+      lynx_robots_100: -3656339556486762773
+      lynx_robots_101: 8196202586959307481
+      lynx_robots_102: -3394506182502484724
+      lynx_robots_103: -2696542592591634127
+      lynx_robots_104: -6624388466283922732
+      lynx_robots_105: -7265728970543627770
+      lynx_robots_106: -8515505990701335370
+      lynx_robots_107: 5771271700463060999
+      lynx_robots_108: 2367612560032555515
+      lynx_robots_109: 3984064621487671562
+      lynx_robots_11: -4507257263199726241
+      lynx_robots_110: 7877019264539650448
+      lynx_robots_111: 8961649324770984358
+      lynx_robots_112: 3042737797133656688
+      lynx_robots_113: -2860627633759469964
+      lynx_robots_114: 6430405607232844677
+      lynx_robots_115: 2078757165279939725
+      lynx_robots_116: 1579083939794676361
+      lynx_robots_117: -6152290982941104164
+      lynx_robots_118: -6565428039745625237
+      lynx_robots_119: 9180732704433224174
+      lynx_robots_12: -7751067544046553787
+      lynx_robots_120: -389386174330012305
+      lynx_robots_121: 8305030256477508617
+      lynx_robots_122: -1147029037
+      lynx_robots_123: 1770259749
+      lynx_robots_126: -8658623384844177920
+      lynx_robots_127: 753631407370477300
+      lynx_robots_128: 248260723403230077
+      lynx_robots_129: -3016449542919848969
+      lynx_robots_13: 2117297735286236590
+      lynx_robots_130: -7102406277415617557
+      lynx_robots_131: 6836148892404481576
+      lynx_robots_132: -2490162654375131229
+      lynx_robots_133: 5874002322457165932
+      lynx_robots_134: -7596813566550834441
+      lynx_robots_135: 5837414754654754088
+      lynx_robots_136: -378680630769559690
+      lynx_robots_137: 3675347802408808910
+      lynx_robots_138: -3219572662600972099
+      lynx_robots_139: 6646780170832351984
+      lynx_robots_140: 1361625422560361018
+      lynx_robots_142: 6631851213361927164
+      lynx_robots_143: 2725919294738948203
+      lynx_robots_144: 8346197052729092313
+      lynx_robots_145: -3227042089238859588
+      lynx_robots_146: 1655751363835570066
+      lynx_robots_147: 5621348191900780698
+      lynx_robots_148: 5401564553468454596
+      lynx_robots_149: -2276704698030408188
+      lynx_robots_15: -8010867033043839557
+      lynx_robots_150: 5615617348769282140
+      lynx_robots_151: 5407399794406894482
+      lynx_robots_152: 6320688686393964639
+      lynx_robots_153: -6001787091863839971
+      lynx_robots_158: -1739187121629048787
+      lynx_robots_159: 5626307607272161952
+      lynx_robots_16: 1503099314507612972
+      lynx_robots_160: -5000997917870020908
+      lynx_robots_161: 8793615796114016868
+      lynx_robots_162: -2816482010790640722
+      lynx_robots_163: 6932929813860028462
+      lynx_robots_164: 8723580168029900819
+      lynx_robots_165: -3800534901813582045
+      lynx_robots_166: 767831247352069655
+      lynx_robots_167: -5214089700080533401
+      lynx_robots_168: 7760548511884901067
+      lynx_robots_169: 5084010526711283391
+      lynx_robots_17: -2496983631650118188
+      lynx_robots_170: -6357104816992228347
+      lynx_robots_171: 6983445187586550396
+      lynx_robots_172: -6977366714118638586
+      lynx_robots_173: 776257700960863308
+      lynx_robots_174: -7384162883881186832
+      lynx_robots_175: 3771276594202596209
+      lynx_robots_176: 7410162138034601124
+      lynx_robots_177: -2784856945856578273
+      lynx_robots_178: -2908884109014283882
+      lynx_robots_179: -5759894080064804613
+      lynx_robots_18: -8292597587846602838
+      lynx_robots_180: -4613032315353843496
+      lynx_robots_181: 8647837046807413644
+      lynx_robots_182: -6576169507327894244
+      lynx_robots_183: 3501361153790160489
+      lynx_robots_184: -3729873695320380057
+      lynx_robots_185: -8940523535570187385
+      lynx_robots_186: 6255626615964503879
+      lynx_robots_187: -1720963237273883067
+      lynx_robots_188: 4364299934870105787
+      lynx_robots_189: -2556361297179822673
+      lynx_robots_19: -3674818905085522320
+      lynx_robots_190: -7713026904076796466
+      lynx_robots_191: 5647071090078370316
+      lynx_robots_192: 1799405996762890054
+      lynx_robots_193: 6811763315159157349
+      lynx_robots_194: 2347729435004191204
+      lynx_robots_195: -9154204903004590768
+      lynx_robots_196: 7154803487872458210
+      lynx_robots_197: -335370207544833524
+      lynx_robots_198: -1798334650809179499
+      lynx_robots_199: -5128384732217303303
+      lynx_robots_2: -2445350168210075549
+      lynx_robots_20: -1304648274347032475
+      lynx_robots_200: 1969470928886251963
+      lynx_robots_201: 2395795098048663083
+      lynx_robots_202: 2143414031194434444
+      lynx_robots_203: 7351485129765768900
+      lynx_robots_204: -4155740995527682229
+      lynx_robots_205: 8708604531017091850
+      lynx_robots_206: 5363738022480428810
+      lynx_robots_207: -2710463679927177285
+      lynx_robots_208: 4110314725901582682
+      lynx_robots_209: 5638266369774653669
+      lynx_robots_21: 6746442572538980604
+      lynx_robots_210: -9007038635738026291
+      lynx_robots_211: 7361061837686522993
+      lynx_robots_212: -1651375455418825804
+      lynx_robots_213: -7716559113024795111
+      lynx_robots_214: -7473243817656051221
+      lynx_robots_215: 8966985708470123947
+      lynx_robots_216: -4257671493896638198
+      lynx_robots_217: -234250723883747462
+      lynx_robots_218: -5687390384809249443
+      lynx_robots_219: 997380238865131126
+      lynx_robots_22: -1112416045801542797
+      lynx_robots_220: -1459826926362655641
+      lynx_robots_221: 843355063739893580
+      lynx_robots_222: -7284146994709120434
+      lynx_robots_229: -3649553053106595255
+      lynx_robots_23: 1487953820493575912
+      lynx_robots_230: -1614784177839758964
+      lynx_robots_231: -8885994218471297449
+      lynx_robots_232: -585172952025340531
+      lynx_robots_236: -7155823440829489910
+      lynx_robots_237: 4512367937023530311
+      lynx_robots_238: 3673463079393032360
+      lynx_robots_239: -3667362131398490869
+      lynx_robots_24: 3443693939654098630
+      lynx_robots_240: 8410427568421556241
+      lynx_robots_241: 7554530287021875709
+      lynx_robots_242: -6148382922404875668
+      lynx_robots_243: 1010271462112408431
+      lynx_robots_244: 6305992621788424352
+      lynx_robots_245: 3634441258072335942
+      lynx_robots_246: 3161841743733104119
+      lynx_robots_247: 164802458770625618
+      lynx_robots_248: 8461356605222945590
+      lynx_robots_249: -7040392628201414506
+      lynx_robots_25: -9078883978308121443
+      lynx_robots_250: 8291703216081579375
+      lynx_robots_251: -7003435613660989393
+      lynx_robots_252: 4131733258129442524
+      lynx_robots_253: -49696225034176254
+      lynx_robots_254: -3255185206437609308
+      lynx_robots_255: 5261663597109044187
+      lynx_robots_256: 2461971776762565214
+      lynx_robots_257: -848649178994074321
+      lynx_robots_258: 6685919731005673097
+      lynx_robots_259: -1718693139155347854
+      lynx_robots_26: 2392654020054978055
+      lynx_robots_260: 7549816144866297342
+      lynx_robots_261: 1113233109688061731
+      lynx_robots_262: -1116836742060048128
+      lynx_robots_263: 6051562107380797116
+      lynx_robots_264: 4430257796542235690
+      lynx_robots_265: -5531911778183978345
+      lynx_robots_266: -3245607041416444090
+      lynx_robots_267: -8996439418946229628
+      lynx_robots_268: -3674834057908981806
+      lynx_robots_269: 8771144274251339950
+      lynx_robots_27: -6489804651031040548
+      lynx_robots_270: 3777682681229922135
+      lynx_robots_271: -8041847805739172341
+      lynx_robots_272: -3091819399275297310
+      lynx_robots_273: 4461220330210741953
+      lynx_robots_274: -1840172887125421090
+      lynx_robots_275: 7454805672680956059
+      lynx_robots_276: 3237107560851695121
+      lynx_robots_277: 7597156759093503211
+      lynx_robots_278: 7498254500049408356
+      lynx_robots_279: 4952377922205838935
+      lynx_robots_28: -7105015297990637680
+      lynx_robots_280: -1473043952415010698
+      lynx_robots_281: 6412512107604329688
+      lynx_robots_282: -4552798619085346555
+      lynx_robots_283: 7384436899498359374
+      lynx_robots_284: 7403831201291013843
+      lynx_robots_285: -1578469532022830469
+      lynx_robots_286: 8744457853413782561
+      lynx_robots_287: -19931878839316662
+      lynx_robots_288: -9596481449911875
+      lynx_robots_289: -7497626384267596092
+      lynx_robots_29: 9115029269136229111
+      lynx_robots_290: 2962207769521987815
+      lynx_robots_291: 3095539526428174685
+      lynx_robots_292: 7405300132321406760
+      lynx_robots_293: -2539783893747687538
+      lynx_robots_294: -497730431542882405
+      lynx_robots_295: 3580317965493373219
+      lynx_robots_296: -1616044503590269554
+      lynx_robots_297: 8782612437856398153
+      lynx_robots_298: 3478093681839550340
+      lynx_robots_299: 2584392602789250983
+      lynx_robots_3: 6349846908708096872
+      lynx_robots_30: 2937664522548572243
+      lynx_robots_300: 6370374995331476880
+      lynx_robots_301: -250307899245681531
+      lynx_robots_302: 734106114068723465
+      lynx_robots_303: 2682210064160558096
+      lynx_robots_304: 367943766306423111
+      lynx_robots_305: 6593723487833985837
+      lynx_robots_306: -4448412665340471696
+      lynx_robots_307: 7171173770950644561
+      lynx_robots_308: -1740173919772271839
+      lynx_robots_309: 6345812408006678047
+      lynx_robots_31: 3324771646495298164
+      lynx_robots_310: -4217936822472280575
+      lynx_robots_311: 3206396373008709355
+      lynx_robots_312: -3046743474282533848
+      lynx_robots_313: 3555387774660855436
+      lynx_robots_314: 5512029458723333667
+      lynx_robots_315: -4661177917842961783
+      lynx_robots_316: -4968032925195435064
+      lynx_robots_317: 547752373697184983
+      lynx_robots_318: -8691594854914393943
+      lynx_robots_319: 3040230748088439200
+      lynx_robots_32: 8162419294451862857
+      lynx_robots_320: 4096088658457628371
+      lynx_robots_321: 3975329787879740844
+      lynx_robots_322: -5813411251348756555
+      lynx_robots_323: -6207862649456437792
+      lynx_robots_324: 2632670503795767455
+      lynx_robots_325: 3453004032433473139
+      lynx_robots_326: 834256308190609930
+      lynx_robots_327: -8455043689000722870
+      lynx_robots_328: 4860406903379859694
+      lynx_robots_329: -4210827270672921458
+      lynx_robots_33: -6139093015860131470
+      lynx_robots_330: 2984059313102676371
+      lynx_robots_331: 4799846128270732195
+      lynx_robots_332: -4524984020983542742
+      lynx_robots_333: -2985040099268694107
+      lynx_robots_334: -3252076931818389020
+      lynx_robots_335: 2615727358301860
+      lynx_robots_336: 6707205410462076578
+      lynx_robots_337: -1421266573433193163
+      lynx_robots_338: -5630377898641024477
+      lynx_robots_339: 6960186108405991833
+      lynx_robots_34: -504339027718844309
+      lynx_robots_340: 4943596418756403576
+      lynx_robots_341: -8027428681126108924
+      lynx_robots_342: -6889009366186300711
+      lynx_robots_343: -1381576715892986380
+      lynx_robots_344: 8266700931114904111
+      lynx_robots_345: 7021825715745536805
+      lynx_robots_346: -6335219428275062466
+      lynx_robots_347: 1245521882340584680
+      lynx_robots_348: -2216169459647776640
+      lynx_robots_349: -5736070095668061793
+      lynx_robots_35: -7810705866648560636
+      lynx_robots_350: -7859771302475697473
+      lynx_robots_351: 7254026056531127555
+      lynx_robots_352: 764465693511964651
+      lynx_robots_353: 3288425139806299995
+      lynx_robots_354: 8077395848715623368
+      lynx_robots_355: -2969416251792849421
+      lynx_robots_356: 5238093568638400773
+      lynx_robots_357: -1112428079356967019
+      lynx_robots_358: 5425657656384247001
+      lynx_robots_359: -661023148581721806
+      lynx_robots_36: 765430219005966592
+      lynx_robots_360: 3394422600322931280
+      lynx_robots_361: 7002914987482702601
+      lynx_robots_362: -4089187122531722095
+      lynx_robots_363: 6502620002861097617
+      lynx_robots_364: 2692592237369050917
+      lynx_robots_365: -4276872007483020658
+      lynx_robots_366: -3379915874412336477
+      lynx_robots_367: 7434205491670772128
+      lynx_robots_368: 5089498843600571058
+      lynx_robots_369: -3491806899270108138
+      lynx_robots_37: 278045116583819590
+      lynx_robots_370: 8165279129887712753
+      lynx_robots_371: -5121208068457661227
+      lynx_robots_372: 4469654488897509551
+      lynx_robots_373: -5788183251758606046
+      lynx_robots_374: -7497503893041848826
+      lynx_robots_375: -2890146954525745201
+      lynx_robots_376: 4320850664330036055
+      lynx_robots_377: -3391774951772705608
+      lynx_robots_378: -4310173642428886069
+      lynx_robots_379: 3354079881128629636
+      lynx_robots_38: 900790146351416443
+      lynx_robots_380: -6334290767214548047
+      lynx_robots_381: -7601649740126843429
+      lynx_robots_382: -7882725100066841517
+      lynx_robots_383: 7115433662579048274
+      lynx_robots_384: -5413304860941293252
+      lynx_robots_385: -3386628701315067206
+      lynx_robots_386: -8622444669865816143
+      lynx_robots_387: -2934626042551500179
+      lynx_robots_388: 3421470112887407549
+      lynx_robots_389: 6292386159106259425
+      lynx_robots_39: 3221212622152760182
+      lynx_robots_390: 7315288243730480053
+      lynx_robots_391: 7813916917645597475
+      lynx_robots_392: 653185583361665170
+      lynx_robots_393: -3189309821108880034
+      lynx_robots_394: 3918778356503025765
+      lynx_robots_395: -2211605610510126930
+      lynx_robots_396: -867176916988659604
+      lynx_robots_397: -8245699964078871168
+      lynx_robots_398: -508702557565832288
+      lynx_robots_399: -5684047545214215799
+      lynx_robots_4: -5869667333728342092
+      lynx_robots_40: 2008345967904828794
+      lynx_robots_400: 5618793766637887315
+      lynx_robots_401: -3080021242475376781
+      lynx_robots_402: 5882789952232359777
+      lynx_robots_403: 7512787593368686119
+      lynx_robots_404: -6073537968082649862
+      lynx_robots_405: 969886751614882720
+      lynx_robots_406: 7658032040282797600
+      lynx_robots_407: -7165876546325209209
+      lynx_robots_408: -9085625343591624254
+      lynx_robots_409: -6322017254370346492
+      lynx_robots_41: 7660825043860048130
+      lynx_robots_410: 1626206088864406809
+      lynx_robots_411: -2061000719780758392
+      lynx_robots_412: 7108176761564783598
+      lynx_robots_413: -4641262377920765494
+      lynx_robots_414: 463261232968096016
+      lynx_robots_415: 4928182412608259240
+      lynx_robots_416: -7841730339742039699
+      lynx_robots_417: -1490164635900704075
+      lynx_robots_418: 1673445062189604854
+      lynx_robots_419: -929154653753324295
+      lynx_robots_42: -703621754329406039
+      lynx_robots_420: 7056433684222923347
+      lynx_robots_421: 1478896988513263018
+      lynx_robots_422: -1103010379713954573
+      lynx_robots_423: -4001024261571511489
+      lynx_robots_424: -2556790061064448747
+      lynx_robots_425: -5914393476692876685
+      lynx_robots_426: 3531191963743198756
+      lynx_robots_427: -554458002490267474
+      lynx_robots_43: 2655242219476757056
+      lynx_robots_44: 4275299176052635796
+      lynx_robots_45: -6204785171341909369
+      lynx_robots_46: -161486691697939099
+      lynx_robots_47: 8214146969167344961
+      lynx_robots_48: -9101751610962630765
+      lynx_robots_49: -6753498199885722075
+      lynx_robots_5: -916237571
+      lynx_robots_50: -6653574024667613002
+      lynx_robots_51: -4573154058746459595
+      lynx_robots_52: 115085590496674626
+      lynx_robots_53: -8036660347915684087
+      lynx_robots_54: 3085965897603014642
+      lynx_robots_55: -8008484382534932456
+      lynx_robots_56: 8851098048585879504
+      lynx_robots_57: -5736075389594278448
+      lynx_robots_58: -2127574508947006233
+      lynx_robots_59: 6029543403054285787
+      lynx_robots_60: -2651788993563144498
+      lynx_robots_61: 8407246802265381602
+      lynx_robots_62: 6638979920970299011
+      lynx_robots_63: 71944048120916603
+      lynx_robots_64: -1321469109538064497
+      lynx_robots_65: 6204561594574548268
+      lynx_robots_66: 1193307951969865053
+      lynx_robots_67: -2928837891361506089
+      lynx_robots_68: -367918231429608932
+      lynx_robots_69: -5449217297776965581
+      lynx_robots_70: -6508373875880783476
+      lynx_robots_71: -6137589825015869759
+      lynx_robots_72: -3236993985019035718
+      lynx_robots_73: -839259455735354574
+      lynx_robots_74: 4802276911133850324
+      lynx_robots_75: -3909603249436574143
+      lynx_robots_76: -739409250061233836
+      lynx_robots_77: 3347944049822546879
+      lynx_robots_78: 7964531221940576890
+      lynx_robots_79: 2631743082719548705
+      lynx_robots_80: -6661748205670281607
+      lynx_robots_81: 4165768817659829848
+      lynx_robots_82: 4543240044220475497
+      lynx_robots_83: 4659408174949853439
+      lynx_robots_84: 2437808621468350263
+      lynx_robots_85: 4716149980656067288
+      lynx_robots_86: 6200554643746237354
+      lynx_robots_87: 3281682530830116836
+      lynx_robots_88: -1830860819494794700
+      lynx_robots_89: -6260925612129333582
+      lynx_robots_9: 1121861152914915810
+      lynx_robots_90: 2604510368364641055
+      lynx_robots_91: 3527468003586745159
+      lynx_robots_92: 8919139355677743229
+      lynx_robots_93: -235006426341339176
+      lynx_robots_94: -7410506551586009110
+      lynx_robots_95: -5375099206148973392
+      lynx_robots_96: 2187227010740499238
+      lynx_robots_97: 5528743835682342363
+      lynx_robots_98: 8513142695661382077
+      lynx_robots_99: -4793168588036651987
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

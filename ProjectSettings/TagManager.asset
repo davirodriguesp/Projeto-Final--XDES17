@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Hazard
+  - Ground
+  - PhaseEnd
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - Background
+  - Foreground
+  - Hazard
+  - Player
+  - PlayerFeet
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 4064155319
+    locked: 0
+  - name: Midground
+    uniqueID: 4172699065
+    locked: 0
+  - name: Foreground
+    uniqueID: 2114888073
+    locked: 0
+  - name: Hazards
+    uniqueID: 4032056807
+    locked: 0
+  - name: ForegroundHard
+    uniqueID: 2175341769
+    locked: 0
+  - name: Player
+    uniqueID: 2700495647
+    locked: 0
+  m_RenderingLayers:
+  - Default

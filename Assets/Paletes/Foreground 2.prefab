@@ -1,0 +1,1451 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3882813824889848103
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4582186597582604671}
+  - component: {fileID: 8791047214026826883}
+  m_Layer: 0
+  m_Name: Foreground 2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4582186597582604671
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3882813824889848103}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 2374742898570134836}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!156049354 &8791047214026826883
+Grid:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3882813824889848103}
+  m_Enabled: 1
+  m_CellSize: {x: 6, y: 3, z: 0}
+  m_CellGap: {x: 0, y: 0, z: 0}
+  m_CellLayout: 0
+  m_CellSwizzle: 0
+--- !u!1 &4414624774993002353
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2374742898570134836}
+  - component: {fileID: 3812481227719734689}
+  - component: {fileID: 3289497681696819731}
+  m_Layer: 0
+  m_Name: Layer1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2374742898570134836
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4414624774993002353}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4582186597582604671}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1839735485 &3812481227719734689
+Tilemap:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4414624774993002353}
+  m_Enabled: 1
+  m_Tiles:
+  - first: {x: 0, y: -9, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 81
+      m_TileSpriteIndex: 81
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 1, y: -9, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 82
+      m_TileSpriteIndex: 82
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 2, y: -9, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 83
+      m_TileSpriteIndex: 83
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 3, y: -9, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 84
+      m_TileSpriteIndex: 84
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 0, y: -8, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 72
+      m_TileSpriteIndex: 72
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 1, y: -8, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 73
+      m_TileSpriteIndex: 73
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 2, y: -8, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 74
+      m_TileSpriteIndex: 74
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 3, y: -8, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 75
+      m_TileSpriteIndex: 75
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 4, y: -8, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 76
+      m_TileSpriteIndex: 76
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 5, y: -8, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 77
+      m_TileSpriteIndex: 77
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 6, y: -8, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 78
+      m_TileSpriteIndex: 78
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 7, y: -8, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 79
+      m_TileSpriteIndex: 79
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 8, y: -8, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 80
+      m_TileSpriteIndex: 80
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 0, y: -7, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 63
+      m_TileSpriteIndex: 63
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 1, y: -7, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 64
+      m_TileSpriteIndex: 64
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 2, y: -7, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 65
+      m_TileSpriteIndex: 65
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 3, y: -7, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 66
+      m_TileSpriteIndex: 66
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 4, y: -7, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 67
+      m_TileSpriteIndex: 67
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 5, y: -7, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 68
+      m_TileSpriteIndex: 68
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 6, y: -7, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 69
+      m_TileSpriteIndex: 69
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 7, y: -7, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 70
+      m_TileSpriteIndex: 70
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 8, y: -7, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 71
+      m_TileSpriteIndex: 71
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 0, y: -6, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 54
+      m_TileSpriteIndex: 54
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 1, y: -6, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 55
+      m_TileSpriteIndex: 55
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 2, y: -6, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 56
+      m_TileSpriteIndex: 56
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 3, y: -6, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 57
+      m_TileSpriteIndex: 57
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 4, y: -6, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 58
+      m_TileSpriteIndex: 58
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 5, y: -6, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 59
+      m_TileSpriteIndex: 59
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 6, y: -6, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 60
+      m_TileSpriteIndex: 60
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 7, y: -6, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 61
+      m_TileSpriteIndex: 61
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 8, y: -6, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 62
+      m_TileSpriteIndex: 62
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 0, y: -5, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 45
+      m_TileSpriteIndex: 45
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 1, y: -5, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 46
+      m_TileSpriteIndex: 46
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 2, y: -5, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 47
+      m_TileSpriteIndex: 47
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 3, y: -5, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 48
+      m_TileSpriteIndex: 48
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 4, y: -5, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 49
+      m_TileSpriteIndex: 49
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 5, y: -5, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 50
+      m_TileSpriteIndex: 50
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 6, y: -5, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 51
+      m_TileSpriteIndex: 51
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 7, y: -5, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 52
+      m_TileSpriteIndex: 52
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 8, y: -5, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 53
+      m_TileSpriteIndex: 53
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 0, y: -4, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 36
+      m_TileSpriteIndex: 36
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 1, y: -4, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 37
+      m_TileSpriteIndex: 37
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 2, y: -4, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 38
+      m_TileSpriteIndex: 38
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 3, y: -4, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 39
+      m_TileSpriteIndex: 39
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 4, y: -4, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 40
+      m_TileSpriteIndex: 40
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 5, y: -4, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 41
+      m_TileSpriteIndex: 41
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 6, y: -4, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 42
+      m_TileSpriteIndex: 42
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 7, y: -4, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 43
+      m_TileSpriteIndex: 43
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 8, y: -4, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 44
+      m_TileSpriteIndex: 44
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 0, y: -3, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 27
+      m_TileSpriteIndex: 27
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 1, y: -3, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 28
+      m_TileSpriteIndex: 28
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 2, y: -3, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 29
+      m_TileSpriteIndex: 29
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 3, y: -3, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 30
+      m_TileSpriteIndex: 30
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 4, y: -3, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 31
+      m_TileSpriteIndex: 31
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 5, y: -3, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 32
+      m_TileSpriteIndex: 32
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 6, y: -3, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 33
+      m_TileSpriteIndex: 33
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 7, y: -3, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 34
+      m_TileSpriteIndex: 34
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 8, y: -3, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 35
+      m_TileSpriteIndex: 35
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 0, y: -2, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 18
+      m_TileSpriteIndex: 18
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 1, y: -2, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 19
+      m_TileSpriteIndex: 19
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 2, y: -2, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 20
+      m_TileSpriteIndex: 20
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 3, y: -2, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 21
+      m_TileSpriteIndex: 21
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 4, y: -2, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 22
+      m_TileSpriteIndex: 22
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 5, y: -2, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 23
+      m_TileSpriteIndex: 23
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 6, y: -2, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 24
+      m_TileSpriteIndex: 24
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 7, y: -2, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 25
+      m_TileSpriteIndex: 25
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 8, y: -2, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 26
+      m_TileSpriteIndex: 26
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 0, y: -1, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 9
+      m_TileSpriteIndex: 9
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 1, y: -1, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 10
+      m_TileSpriteIndex: 10
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 2, y: -1, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 11
+      m_TileSpriteIndex: 11
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 3, y: -1, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 12
+      m_TileSpriteIndex: 12
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 4, y: -1, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 13
+      m_TileSpriteIndex: 13
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 5, y: -1, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 14
+      m_TileSpriteIndex: 14
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 6, y: -1, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 15
+      m_TileSpriteIndex: 15
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 7, y: -1, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 16
+      m_TileSpriteIndex: 16
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 8, y: -1, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 17
+      m_TileSpriteIndex: 17
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 0, y: 0, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 0
+      m_TileSpriteIndex: 0
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 1, y: 0, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 1
+      m_TileSpriteIndex: 1
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 2, y: 0, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 2
+      m_TileSpriteIndex: 2
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 3, y: 0, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 3
+      m_TileSpriteIndex: 3
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 4, y: 0, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 4
+      m_TileSpriteIndex: 4
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 5, y: 0, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 5
+      m_TileSpriteIndex: 5
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 6, y: 0, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 6
+      m_TileSpriteIndex: 6
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 7, y: 0, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 7
+      m_TileSpriteIndex: 7
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 8, y: 0, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 8
+      m_TileSpriteIndex: 8
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 5, y: 2, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 53
+      m_TileSpriteIndex: 53
+      m_TileMatrixIndex: 1
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  - first: {x: 6, y: 2, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 53
+      m_TileSpriteIndex: 53
+      m_TileMatrixIndex: 2
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741825
+  m_AnimatedTiles: {}
+  m_TileAssetArray:
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 6e53351c6c23be344a298da99e1d47f0, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 25900b0afb105fe4c9910c7b7416b0d5, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 57879c0974b0883488b2b527949f5cd6, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: f94e9cd0ebd25474bb0a02e8001bc070, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 4d5ebad99e3dd824ba598943e1c945f5, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 89c723ad7bb53ff40a2470f78b76cba3, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 4ebe08f01573ceb42aff08696f20f4c5, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: a57fc80e492218d4ea3756324f895fcb, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 22d43285cf6dca84290a8a3f59598421, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 96be5872149745449bfac7191673789e, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: ab9cf6fc29866524997e70fe630fa4c7, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 5212f4e72e51fd240b5054b6ed3ac965, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 832d244fce47c6e4380f969841898325, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 1312477a72facbb4b8d13aa2acacbe4c, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: b1aed851dc84600468fff8deb111da43, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 8dc1bebbd74c41844901d6c8c20032e9, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 4d2367dfa4d2d1846bc2f2ef645c6ea7, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: a4eb04f533fa8844595ee8fa7f866a2a, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: b3e99078ea87bfc489e36706e97097b0, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 6e55876ff5391ef4f98e4d366bf39ad8, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: df8dae636b63adb4c9f4bcedbd3d47fe, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 0b199a7cf5a019f4ebff96fdb4db6bfa, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 1e99b905eae62ca43b54cf5969d987a6, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 6b3deb986ed738741a83730afa366f62, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 152db0db0ad5c1740b110feda607b2a1, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 314994697c197fd4babf93db423a3fe7, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 15bc5e8f84fc52e44bcdc74c1c243508, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 9bdc5197c152026468ee281116f66391, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 57d02830936d5184babdcaac4bf3080f, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 99cbba9864969744782f5ba02c778359, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: a2439b8947cf1ab43a31704b4d69fe08, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: ddffa4334208c07469449e0f08499f1b, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 21c69a58250de4542a4674feab862a70, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: d47d1cee58d1571458512de55ef65126, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: e7967460e808204458479e947ecd4bc4, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 6c77f033f48f06c428cf11a6a4a7549a, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: b2eb35be9f3f95d4b9d76adbee176c6d, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 67b3c85f2dd6f204ab2e422ae717135f, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: d090ff7df4b34bc43b838d43462e2a70, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: e7efc62d1f82c2549baa285645032651, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: e9d55f5ce42b1664995fce19f60d7a6a, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: ed6a746f10b40784d8390f90edaf88ef, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 93bfcea5cca69cc4e9c337550ab98a59, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: b0920271faa304f4893c8d219a38db86, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 4c950b32a4e08b946ba6ec52fab99294, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: a4d068bf8cac9724ba4a70dfa23f074b, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: faa65b40d623d14418a7b8af47040b7a, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 32e89d45426bac74d8535c09561711dd, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: eee875300218b754689bfd7eec6499a0, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 1f25b5a158db0b445b0efcb965f1a435, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 16b34eb471f90df438af67eeebc387ae, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: b1529828cf32f8a4e92260d1fca2ee38, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 4211f13c14ce79f47875b88f2b7903f8, type: 2}
+  - m_RefCount: 3
+    m_Data: {fileID: 11400000, guid: ff7bb358a47831147b4c5b88686b6435, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 8189817f4bdb31b4fba71351eff35333, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: c0cadb1e634859545901798f622c1022, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: a0a266a13f15c324bb4ce1bb2f91ed3b, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 18d6d868411f8ce44b42899afaf1176b, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 18ef61967fa091f498d50ba3893c8fa7, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: a4ec293279fb85c4aae016ec0201caa5, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 885bedd1b67c5664b908cc9bf57df030, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: e33877ba35746c746a968951bd77ce45, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: a232c9176ae59c049ad821e2083b4fa2, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: bcbc1935462a3ef469df5d832d3822c6, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: ce337a6e64decf04f89e87f5a5a05cf6, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: f646f3214d371e84bbcf18c8674f3754, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 2f396c5ef247a6c4e96354e8f84b4590, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 0dc2c9a9a3d4ec046a3c8d72278b95ff, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 0396a2c08e1f92546b0718b34c070373, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: f89f83bd6c9fdb54a8e2107e8ede6829, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 4f0228cdec448894c8721c1bc7781de9, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 5f38bf4d451386f478b7adbb4df1639f, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: dc27b9e8065c3d342b8f154b64e431b4, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: b0c23000cacee034b86ac31d5692698d, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: f973847ac6885cf48ac519fc9a7f5cf9, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 14a5065d36d49ff4cbcd830adfbc9160, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: f1de1eb038d039d4fa8a6c546a845407, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 51ae91e057ed059489e6b88bd23b1083, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: d270aabe1a4713f4a82413c6fba1886f, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: bad63311d546faf4bbc341c45a4da460, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: fe5c3315149ede145a4006f28af28423, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 4949292a9dbed734d9f2e3339c4eeae6, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 5b924c1816ebef74b9e3c2ece98ce2ab, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 977d4fcaeb8606b469f14979df5b3a95, type: 2}
+  - m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 55b35c988452f714f801a2947f83f651, type: 2}
+  m_TileSpriteArray:
+  - m_RefCount: 1
+    m_Data: {fileID: 1840328098, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 2141661241, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1363698710, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1582543361, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1594469645, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -83855650, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1935760778, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -121984744, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -901051837, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -115970298, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1212676788, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -2002912814, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1466559056, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1973631257, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -519700648, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -401076464, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1850682736, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 262658799, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 675135274, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -2136589715, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 253837107, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1983696101, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -82925308, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1747193539, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1886643678, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 502381625, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1259369956, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1563493403, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1880289183, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1498916132, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -495473805, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 698174466, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 904170249, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1780927158, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1867847050, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1858829920, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -2022931634, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1380883276, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1918112514, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1268285116, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1370356506, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1390932388, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 199751338, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -538322997, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -989272459, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1024783844, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1660399110, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1006749259, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 397421041, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 2026448058, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1425387715, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -496149968, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -2109398999, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 3
+    m_Data: {fileID: -1339063384, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 965224222, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 588306999, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 827212454, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -88582750, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1142664610, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1691041625, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1551364455, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1927620239, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1714553266, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1204553509, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -341001752, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1311395283, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1258791141, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -802507365, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -38054309, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1264874719, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 954757476, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1890516380, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1104211754, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -811961387, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 86196020, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1592163412, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 617280550, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1879657494, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 94176291, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 343228696, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1059481972, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -904842321, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: -1173234940, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 1075970643, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  - m_RefCount: 1
+    m_Data: {fileID: 145400201, guid: 3aba9d411bfebb046b706005fcff83cc, type: 3}
+  m_TileMatrixArray:
+  - m_RefCount: 85
+    m_Data:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+  - m_RefCount: 1
+    m_Data:
+      e00: -1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: -1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+  - m_RefCount: 1
+    m_Data:
+      e00: 0
+      e01: -1
+      e02: 0
+      e03: 0
+      e10: 1
+      e11: 0
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+  m_TileColorArray:
+  - m_RefCount: 87
+    m_Data: {r: 1, g: 1, b: 1, a: 1}
+  m_TileObjectToInstantiateArray: []
+  m_AnimationFrameRate: 1
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Origin: {x: 0, y: -9, z: 0}
+  m_Size: {x: 9, y: 12, z: 1}
+  m_TileAnchor: {x: 0.5, y: 0.5, z: 0}
+  m_TileOrientation: 0
+  m_TileOrientationMatrix:
+    e00: 1
+    e01: 0
+    e02: 0
+    e03: 0
+    e10: 0
+    e11: 1
+    e12: 0
+    e13: 0
+    e20: 0
+    e21: 0
+    e22: 1
+    e23: 0
+    e30: 0
+    e31: 0
+    e32: 0
+    e33: 1
+--- !u!483693784 &3289497681696819731
+TilemapRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4414624774993002353}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 0
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 0
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_ChunkSize: {x: 32, y: 32, z: 32}
+  m_ChunkCullingBounds: {x: 2.5, y: 1, z: 0}
+  m_MaxChunkCount: 16
+  m_MaxFrameAge: 16
+  m_SortOrder: 0
+  m_Mode: 0
+  m_DetectChunkCullingBounds: 0
+  m_MaskInteraction: 0
+--- !u!114 &6331235054827376836
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 12395, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: Palette Settings
+  m_EditorClassIdentifier: 
+  cellSizing: 0
+  m_TransparencySortMode: 0
+  m_TransparencySortAxis: {x: 0, y: 0, z: 1}
